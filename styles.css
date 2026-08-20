@@ -191,6 +191,48 @@
     .hero h1{max-width:none;}
   }
 
+  /* ===== HERO FOUNDER PHOTO ===== */
+  .hero-photo-wrap{display:flex;flex-direction:column;align-items:center;position:relative;width:100%;}
+  .hero-photo-frame{
+    width:100%;max-width:320px;aspect-ratio:1/1;border-radius:50%;overflow:hidden;
+    border:3px solid var(--blue);
+    box-shadow:0 0 0 8px rgba(30,95,255,0.10), 0 30px 70px -20px rgba(0,0,0,0.6);
+    position:relative;
+  }
+  .hero-photo-frame img{width:100%;height:100%;object-fit:cover;display:block;}
+  .hero-photo-badge{
+    position:absolute;left:calc(50% - 160px);bottom:18px;
+    background:var(--white);border-radius:14px;padding:10px 16px;
+    box-shadow:0 16px 34px -10px rgba(0,0,0,0.35);
+    display:flex;align-items:center;gap:8px;
+  }
+  .hero-photo-badge .stat-num-sm{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px;color:var(--navy);}
+  .hero-photo-badge span:last-child{font-size:11.5px;color:var(--gray);font-weight:600;max-width:9ch;line-height:1.2;}
+  .hero-photo-caption{margin-top:22px;text-align:center;font-size:11px;letter-spacing:0.12em;color:rgba(255,255,255,0.6);text-transform:uppercase;}
+  @media(min-width:900px){
+    .hero-photo-frame{max-width:360px;}
+    .hero-photo-badge{left:auto;right:8px;}
+  }
+
+  /* ===== ABOUT FOUNDER PHOTO ===== */
+  .split.about-founder{align-items:center;}
+  .founder-photo-wrap{display:flex;flex-direction:column;}
+  .founder-photo-frame{
+    border-radius:20px;overflow:hidden;
+    border:1px solid var(--line);
+    box-shadow:0 0 0 6px rgba(30,95,255,0.06), 0 30px 60px -22px rgba(10,22,40,0.35);
+    position:relative;
+  }
+  .founder-photo-frame::after{
+    content:"";position:absolute;inset:0;border-radius:20px;
+    box-shadow:inset 0 0 0 1px rgba(201,162,39,0.35);
+    pointer-events:none;
+  }
+  .founder-photo-frame img{width:100%;height:auto;display:block;object-fit:cover;aspect-ratio:4/5;}
+  .founder-caption{margin-top:18px;padding-left:4px;border-left:3px solid var(--gold);padding-left:14px;}
+  .founder-caption strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:17px;color:var(--navy);}
+  .founder-caption span{display:block;margin-top:3px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:0.08em;color:var(--gray);text-transform:uppercase;}
+
   /* ===== GENERIC SECTION HEADS ===== */
   .section-head{max-width:640px;margin-bottom:40px;}
   .section-head h2{font-size:clamp(26px,4vw,38px);margin:14px 0 12px;}
@@ -252,6 +294,26 @@
     text-transform:uppercase;color:var(--blue);background:rgba(30,95,255,0.08);padding:6px 12px;border-radius:999px;margin-bottom:16px;width:fit-content;
   }
   .service-card.gold .badge{color:#8a6c14;background:rgba(201,162,39,0.12);}
+
+  /* ===== PREMIUM OFFER (Masterclass) ===== */
+  .offers-grid{align-items:start;}
+  .service-card.premium{
+    position:relative;
+    border:1.5px solid var(--gold);
+    box-shadow:0 30px 60px -22px rgba(201,162,39,0.4);
+    background:linear-gradient(180deg,#FFFDF7 0%, var(--white) 60%);
+  }
+  @media(min-width:760px){
+    .service-card.premium{transform:translateY(-10px);}
+  }
+  .premium-ribbon{
+    position:absolute;top:-13px;right:24px;
+    background:linear-gradient(135deg,var(--gold-light),var(--gold));
+    color:var(--navy);font-family:'IBM Plex Mono',monospace;font-size:10.5px;font-weight:700;
+    letter-spacing:0.08em;text-transform:uppercase;padding:6px 14px;border-radius:999px;
+    box-shadow:0 8px 18px -6px rgba(201,162,39,0.6);
+  }
+  .premium-badge{background:rgba(201,162,39,0.14);color:#8a6c14;}
   .service-card h3{font-size:23px;margin-bottom:10px;}
   .service-card p.desc{color:var(--gray);font-size:15px;margin-bottom:18px;}
   .service-card ul{margin-bottom:22px;flex:1;}
